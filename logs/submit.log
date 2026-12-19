@@ -1,0 +1,954 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-19T12:40:43+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-19T12:40:43+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001349 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001349 --output ./derivatives bash './code/run.sh' '.' '001349' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001349/draft/dandiset.yaml?versionId=aFHlaKMO5VObwpab6TC7QchgYHxy8H88'"...
+2026-12-19T12:40:43+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001349 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AR/sub-Chrm3q-Ncre19-2-AR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AR/sub-Chrm3q-Ncre19-2-AR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-19_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-11_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-10_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-12_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-14_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-16_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-15_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-18_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-20_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#1/sub-hM4Di-Ncre8-3-#1_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#1/sub-hM4Di-Ncre8-3-#1_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-1_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-3_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-2_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-4_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-0_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-6_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-5_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-9_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-8_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-7_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-34_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-32_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-33_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-35_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-34_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-32_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-40_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-41_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-42_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-36_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-37_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-38_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-40_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-41_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-42_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-43_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-44_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-39_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-21_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-17_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-13_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-23_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-24_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-25_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-27_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-26_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-28_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-29_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-31_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-30_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-22_ophys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0/sourcedata/001349/sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-23_ophys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 422)
+Registered 422 of 422 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001349 (--missing-file-content=stream, -J 8) ===
+2026-12-19 12:40:51,298 [    INFO] Validating 422 files
+2026-12-19 12:41:02,496 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:02,520 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:02,730 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:03,298 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:03,457 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:03,495 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:03,653 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:03,668 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-19 12:41:04,050 [    INFO] [1/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:41:04,051 [    INFO] [2/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:41:04,347 [    INFO] [3/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:41:04,956 [    INFO] [4/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:41:04,966 [    INFO] [5/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:41:04,974 [    INFO] [6/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:41:05,163 [    INFO] [7/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:41:05,286 [    INFO] [8/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-34_ophys.nwb: 1 issue
+2026-12-19 12:41:08,452 [    INFO] [9/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:41:08,458 [    INFO] [10/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:41:08,717 [    INFO] [11/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:41:09,063 [    INFO] [12/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:09,268 [    INFO] [13/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:41:09,386 [    INFO] [14/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:41:09,844 [    INFO] [15/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:41:09,929 [    INFO] [16/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:41:12,653 [    INFO] [17/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:41:12,938 [    INFO] [18/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:41:12,945 [    INFO] [19/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:41:13,023 [    INFO] [20/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:41:13,307 [    INFO] [21/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:41:13,440 [    INFO] [22/422] sub-C57-C2-1-ALAR/sub-C57-C2-1-ALAR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:41:13,872 [    INFO] [23/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-26_ophys.nwb: 1 issue
+2026-12-19 12:41:14,009 [    INFO] [24/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:41:16,816 [    INFO] [25/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:41:17,424 [    INFO] [26/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:41:17,636 [    INFO] [27/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:41:17,784 [    INFO] [28/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-30_ophys.nwb: 1 issue
+2026-12-19 12:41:17,889 [    INFO] [29/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:41:17,912 [    INFO] [30/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:41:18,138 [    INFO] [31/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:41:18,388 [    INFO] [32/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:41:21,334 [    INFO] [33/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:41:21,539 [    INFO] [34/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:41:21,920 [    INFO] [35/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:41:21,989 [    INFO] [36/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:41:22,317 [    INFO] [37/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:41:22,392 [    INFO] [38/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:41:22,512 [    INFO] [39/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:41:22,647 [    INFO] [40/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:41:25,515 [    INFO] [41/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:41:25,848 [    INFO] [42/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:41:26,196 [    INFO] [43/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:41:26,342 [    INFO] [44/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:41:26,560 [    INFO] [45/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-31_ophys.nwb: 1 issue
+2026-12-19 12:41:26,803 [    INFO] [46/422] sub-hM4Di-Ncre8-3-#1/sub-hM4Di-Ncre8-3-#1_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:41:26,832 [    INFO] [47/422] sub-FGF9-Ncre-GAD37-5-AL/sub-FGF9-Ncre-GAD37-5-AL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:26,962 [    INFO] [48/422] sub-hM4Di-Ncre8-3-#1/sub-hM4Di-Ncre8-3-#1_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:29,654 [    INFO] [49/422] sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:41:29,920 [    INFO] [50/422] sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:41:30,052 [    INFO] [51/422] sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:30,609 [    INFO] [52/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:41:30,687 [    INFO] [53/422] sub-FGF9-Ncre-GAD36-4-AR/sub-FGF9-Ncre-GAD36-4-AR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:41:30,941 [    INFO] [54/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:41:31,124 [    INFO] [55/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:41:31,233 [    INFO] [56/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:41:33,685 [    INFO] [57/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:41:33,787 [    INFO] [58/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:41:34,446 [    INFO] [59/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:41:34,879 [    INFO] [60/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:41:34,968 [    INFO] [61/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:35,210 [    INFO] [62/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:41:35,480 [    INFO] [63/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:41:35,653 [    INFO] [64/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:41:37,870 [    INFO] [65/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:41:38,209 [    INFO] [66/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:41:38,407 [    INFO] [67/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:41:38,990 [    INFO] [68/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:41:39,272 [    INFO] [69/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:41:39,297 [    INFO] [70/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:41:39,646 [    INFO] [71/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:41:39,882 [    INFO] [72/422] sub-FGF9-Ncre-GAD37-5-BLBR/sub-FGF9-Ncre-GAD37-5-BLBR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:41:41,996 [    INFO] [73/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:41:42,248 [    INFO] [74/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:42,723 [    INFO] [75/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:41:43,054 [    INFO] [76/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:41:43,473 [    INFO] [77/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:41:43,770 [    INFO] [78/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:41:44,308 [    INFO] [79/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:41:44,607 [    INFO] [80/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:41:46,286 [    INFO] [81/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:41:46,610 [    INFO] [82/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:41:47,048 [    INFO] [83/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:41:47,132 [    INFO] [84/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:41:47,676 [    INFO] [85/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:41:47,922 [    INFO] [86/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:41:48,570 [    INFO] [87/422] sub-C57-C2-1-ALBR/sub-C57-C2-1-ALBR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:41:49,109 [    INFO] [88/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:41:50,381 [    INFO] [89/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:41:50,658 [    INFO] [90/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:41:51,249 [    INFO] [91/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-27_ophys.nwb: 1 issue
+2026-12-19 12:41:51,684 [    INFO] [92/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:41:51,722 [    INFO] [93/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:41:52,265 [    INFO] [94/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:41:52,738 [    INFO] [95/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:41:53,441 [    INFO] [96/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:41:54,404 [    INFO] [97/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:41:54,776 [    INFO] [98/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:41:55,517 [    INFO] [99/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:41:55,989 [    INFO] [100/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:41:56,245 [    INFO] [101/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:41:56,391 [    INFO] [102/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:41:56,864 [    INFO] [103/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:41:57,721 [    INFO] [104/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-25_ophys.nwb: 1 issue
+2026-12-19 12:41:58,451 [    INFO] [105/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:41:59,165 [    INFO] [106/422] sub-Chrm3q-Ncre20-7-ALAR/sub-Chrm3q-Ncre20-7-ALAR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:41:59,658 [    INFO] [107/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:42:00,232 [    INFO] [108/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:00,405 [    INFO] [109/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:42:00,537 [    INFO] [110/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:42:01,344 [    INFO] [111/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:01,919 [    INFO] [112/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:42:02,390 [    INFO] [113/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:42:03,030 [    INFO] [114/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:04,109 [    INFO] [115/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:42:04,178 [    INFO] [116/422] sub-FGF9-Ncre-GAD30-7-BL/sub-FGF9-Ncre-GAD30-7-BL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:42:04,752 [    INFO] [117/422] sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:42:05,307 [    INFO] [118/422] sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:42:05,415 [    INFO] [119/422] sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:42:05,945 [    INFO] [120/422] sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:42:06,657 [    INFO] [121/422] sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:07,451 [    INFO] [122/422] sub-C57-C6-2-AL/sub-C57-C6-2-AL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:42:08,141 [    INFO] [123/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:42:08,562 [    INFO] [124/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:42:08,875 [    INFO] [125/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:42:09,508 [    INFO] [126/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:42:09,984 [    INFO] [127/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:42:10,014 [    INFO] [128/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:42:10,789 [    INFO] [129/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:42:11,833 [    INFO] [130/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:42:12,533 [    INFO] [131/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:42:12,945 [    INFO] [132/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-25_ophys.nwb: 1 issue
+2026-12-19 12:42:12,998 [    INFO] [133/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:42:13,451 [    INFO] [134/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:42:14,310 [    INFO] [135/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:42:14,314 [    INFO] [136/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:42:15,115 [    INFO] [137/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:16,117 [    INFO] [138/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:16,826 [    INFO] [139/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:42:17,081 [    INFO] [140/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:42:17,379 [    INFO] [141/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:42:17,775 [    INFO] [142/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:42:18,623 [    INFO] [143/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:42:18,731 [    INFO] [144/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:42:19,479 [    INFO] [145/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:20,479 [    INFO] [146/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:42:21,399 [    INFO] [147/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:42:21,610 [    INFO] [148/422] sub-C57-C2-1-AL/sub-C57-C2-1-AL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:42:21,699 [    INFO] [149/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:42:22,173 [    INFO] [150/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:42:23,228 [    INFO] [151/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:23,449 [    INFO] [152/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:42:23,631 [    INFO] [153/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:42:24,806 [    INFO] [154/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:42:25,911 [    INFO] [155/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:42:26,160 [    INFO] [156/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:42:26,400 [    INFO] [157/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:42:26,786 [    INFO] [158/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:42:27,285 [    INFO] [159/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:42:27,869 [    INFO] [160/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:27,909 [    INFO] [161/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:42:29,151 [    INFO] [162/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:42:30,131 [    INFO] [163/422] sub-C57-C2-2-BR/sub-C57-C2-2-BR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:30,653 [    INFO] [164/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:42:30,736 [    INFO] [165/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:30,965 [    INFO] [166/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:42:31,217 [    INFO] [167/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:31,755 [    INFO] [168/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:42:32,067 [    INFO] [169/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:33,374 [    INFO] [170/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:42:34,295 [    INFO] [171/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:42:34,428 [    INFO] [172/422] sub-FGF9-Ncre-GAD30-7-ALBL/sub-FGF9-Ncre-GAD30-7-ALBL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:42:34,901 [    INFO] [173/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:35,088 [    INFO] [174/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:42:35,433 [    INFO] [175/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:42:36,044 [    INFO] [176/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-31_ophys.nwb: 1 issue
+2026-12-19 12:42:36,265 [    INFO] [177/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-27_ophys.nwb: 1 issue
+2026-12-19 12:42:37,731 [    INFO] [178/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-30_ophys.nwb: 1 issue
+2026-12-19 12:42:38,346 [    INFO] [179/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:38,397 [    INFO] [180/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:42:39,005 [    INFO] [181/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-26_ophys.nwb: 1 issue
+2026-12-19 12:42:39,444 [    INFO] [182/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:42:39,700 [    INFO] [183/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:40,250 [    INFO] [184/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:42:42,017 [    INFO] [185/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:42:42,048 [    INFO] [186/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-29_ophys.nwb: 1 issue
+2026-12-19 12:42:42,644 [    INFO] [187/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:42:42,651 [    INFO] [188/422] sub-C57-C2-1-BLBR/sub-C57-C2-1-BLBR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:42:43,074 [    INFO] [189/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:42:43,403 [    INFO] [190/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:44,002 [    INFO] [191/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:42:44,696 [    INFO] [192/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:42:46,143 [    INFO] [193/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:46,614 [    INFO] [194/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:42:46,714 [    INFO] [195/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:42:46,741 [    INFO] [196/422] sub-Chrm3q-Ncre19-2-AL/sub-Chrm3q-Ncre19-2-AL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:42:47,235 [    INFO] [197/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:42:47,326 [    INFO] [198/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:42:47,956 [    INFO] [199/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:42:49,011 [    INFO] [200/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:42:50,049 [    INFO] [201/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-25_ophys.nwb: 1 issue
+2026-12-19 12:42:50,796 [    INFO] [202/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:42:51,277 [    INFO] [203/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:42:51,280 [    INFO] [204/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:42:51,478 [    INFO] [205/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:42:51,781 [    INFO] [206/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:42:51,996 [    INFO] [207/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:42:53,047 [    INFO] [208/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:42:54,307 [    INFO] [209/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:42:54,956 [    INFO] [210/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:42:55,275 [    INFO] [211/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:42:55,441 [    INFO] [212/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:42:55,588 [    INFO] [213/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:42:55,961 [    INFO] [214/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:42:56,157 [    INFO] [215/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:42:57,125 [    INFO] [216/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:42:58,394 [    INFO] [217/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:42:59,066 [    INFO] [218/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:42:59,201 [    INFO] [219/422] sub-C57-C2-1-BR/sub-C57-C2-1-BR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:42:59,523 [    INFO] [220/422] sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:42:59,757 [    INFO] [221/422] sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:43:00,219 [    INFO] [222/422] sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:43:00,279 [    INFO] [223/422] sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:01,361 [    INFO] [224/422] sub-FGF9-Ncre-GAD36-4-BL/sub-FGF9-Ncre-GAD36-4-BL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:02,477 [    INFO] [225/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:02,856 [    INFO] [226/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:43:03,067 [    INFO] [227/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:43:03,502 [    INFO] [228/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:43:03,742 [    INFO] [229/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:43:04,081 [    INFO] [230/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:43:04,273 [    INFO] [231/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:43:05,429 [    INFO] [232/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:43:06,492 [    INFO] [233/422] sub-hM4Di-Ncre8-3-#2/sub-hM4Di-Ncre8-3-#2_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:06,753 [    INFO] [234/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-27_ophys.nwb: 1 issue
+2026-12-19 12:43:07,016 [    INFO] [235/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:43:07,481 [    INFO] [236/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:43:07,908 [    INFO] [237/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:43:08,402 [    INFO] [238/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-25_ophys.nwb: 1 issue
+2026-12-19 12:43:08,576 [    INFO] [239/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-26_ophys.nwb: 1 issue
+2026-12-19 12:43:09,711 [    INFO] [240/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:43:10,685 [    INFO] [241/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:43:10,759 [    INFO] [242/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:43:11,395 [    INFO] [243/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:43:11,491 [    INFO] [244/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-29_ophys.nwb: 1 issue
+2026-12-19 12:43:12,187 [    INFO] [245/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-32_ophys.nwb: 1 issue
+2026-12-19 12:43:12,623 [    INFO] [246/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:43:12,709 [    INFO] [247/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-31_ophys.nwb: 1 issue
+2026-12-19 12:43:14,164 [    INFO] [248/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-30_ophys.nwb: 1 issue
+2026-12-19 12:43:14,608 [    INFO] [249/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:43:15,078 [    INFO] [250/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:43:15,563 [    INFO] [251/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:15,596 [    INFO] [252/422] sub-C57-C2-1-BL/sub-C57-C2-1-BL_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:43:16,443 [    INFO] [253/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:43:16,931 [    INFO] [254/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-42_ophys.nwb: 1 issue
+2026-12-19 12:43:17,100 [    INFO] [255/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-40_ophys.nwb: 1 issue
+2026-12-19 12:43:18,659 [    INFO] [256/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:43:18,872 [    INFO] [257/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:43:19,220 [    INFO] [258/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:43:19,934 [    INFO] [259/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-43_ophys.nwb: 1 issue
+2026-12-19 12:43:19,944 [    INFO] [260/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:43:20,594 [    INFO] [261/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:43:21,102 [    INFO] [262/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-39_ophys.nwb: 1 issue
+2026-12-19 12:43:21,191 [    INFO] [263/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:43:23,015 [    INFO] [264/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-41_ophys.nwb: 1 issue
+2026-12-19 12:43:23,227 [    INFO] [265/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:43:23,402 [    INFO] [266/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-36_ophys.nwb: 1 issue
+2026-12-19 12:43:24,154 [    INFO] [267/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-37_ophys.nwb: 1 issue
+2026-12-19 12:43:24,349 [    INFO] [268/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:43:24,820 [    INFO] [269/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-44_ophys.nwb: 1 issue
+2026-12-19 12:43:25,418 [    INFO] [270/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:43:25,683 [    INFO] [271/422] sub-C57-C2-2-BL/sub-C57-C2-2-BL_ses-38_ophys.nwb: 1 issue
+2026-12-19 12:43:27,161 [    INFO] [272/422] sub-Chrm3q-Ncre19-2-AR/sub-Chrm3q-Ncre19-2-AR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:43:27,597 [    INFO] [273/422] sub-Chrm3q-Ncre19-2-AR/sub-Chrm3q-Ncre19-2-AR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:43:27,869 [    INFO] [274/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:43:28,454 [    INFO] [275/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-30_ophys.nwb: 1 issue
+2026-12-19 12:43:28,646 [    INFO] [276/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:43:28,966 [    INFO] [277/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:43:29,754 [    INFO] [278/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:29,973 [    INFO] [279/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:43:31,166 [    INFO] [280/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-29_ophys.nwb: 1 issue
+2026-12-19 12:43:31,527 [    INFO] [281/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:43:31,858 [    INFO] [282/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-27_ophys.nwb: 1 issue
+2026-12-19 12:43:32,486 [    INFO] [283/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-23_ophys.nwb: 1 issue
+2026-12-19 12:43:32,516 [    INFO] [284/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:43:33,117 [    INFO] [285/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-26_ophys.nwb: 1 issue
+2026-12-19 12:43:33,918 [    INFO] [286/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-25_ophys.nwb: 1 issue
+2026-12-19 12:43:34,083 [    INFO] [287/422] sub-Chrm3q-Ncre20-7-BR/sub-Chrm3q-Ncre20-7-BR_ses-31_ophys.nwb: 1 issue
+2026-12-19 12:43:35,291 [    INFO] [288/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:43:35,952 [    INFO] [289/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:43:36,175 [    INFO] [290/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:43:36,821 [    INFO] [291/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:43:36,833 [    INFO] [292/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:37,712 [    INFO] [293/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:43:38,273 [    INFO] [294/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:43:38,547 [    INFO] [295/422] sub-Chrm3q-Ncre19-2-BR/sub-Chrm3q-Ncre19-2-BR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:39,831 [    INFO] [296/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:43:40,251 [    INFO] [297/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:43:40,453 [    INFO] [298/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:43:41,326 [    INFO] [299/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:43:41,466 [    INFO] [300/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:42,079 [    INFO] [301/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:43:42,387 [    INFO] [302/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:42,650 [    INFO] [303/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:43:43,863 [    INFO] [304/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:43:44,211 [    INFO] [305/422] sub-Chrm3q-Ncre19-2-BL/sub-Chrm3q-Ncre19-2-BL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:43:44,770 [    INFO] [306/422] sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:45,176 [    INFO] [307/422] sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:45,710 [    INFO] [308/422] sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:43:46,048 [    INFO] [309/422] sub-FGF9-Ncre-GAD36-4-ALBR/sub-FGF9-Ncre-GAD36-4-ALBR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:43:46,729 [    INFO] [310/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:43:46,865 [    INFO] [311/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:43:48,025 [    INFO] [312/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:43:48,574 [    INFO] [313/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:43:49,111 [    INFO] [314/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:49,734 [    INFO] [315/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:43:49,964 [    INFO] [316/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:43:50,340 [    INFO] [317/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:43:50,841 [    INFO] [318/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:43:51,261 [    INFO] [319/422] sub-hM4Di-Ncre8-3-#3/sub-hM4Di-Ncre8-3-#3_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:52,592 [    INFO] [320/422] sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:43:52,728 [    INFO] [321/422] sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:53,469 [    INFO] [322/422] sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:43:54,080 [    INFO] [323/422] sub-Chrm3q-Ncre20-7-AR/sub-Chrm3q-Ncre20-7-AR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:54,182 [    INFO] [324/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:43:54,600 [    INFO] [325/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:43:55,154 [    INFO] [326/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:43:55,376 [    INFO] [327/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:43:57,263 [    INFO] [328/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:43:57,268 [    INFO] [329/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:43:57,536 [    INFO] [330/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:43:58,407 [    INFO] [331/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:43:58,591 [    INFO] [332/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:43:58,847 [    INFO] [333/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:43:59,232 [    INFO] [334/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:43:59,604 [    INFO] [335/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:44:01,373 [    INFO] [336/422] sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:44:01,446 [    INFO] [337/422] sub-Chrm3q-Ncre20-7-AL/sub-Chrm3q-Ncre20-7-AL_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:44:01,803 [    INFO] [338/422] sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:44:02,570 [    INFO] [339/422] sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:44:02,756 [    INFO] [340/422] sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:44:03,099 [    INFO] [341/422] sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:44:03,499 [    INFO] [342/422] sub-C57-C6-2-AR/sub-C57-C6-2-AR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:44:04,120 [    INFO] [343/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-24_ophys.nwb: 1 issue
+2026-12-19 12:44:05,543 [    INFO] [344/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:44:05,686 [    INFO] [345/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:44:05,884 [    INFO] [346/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:44:06,885 [    INFO] [347/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:44:07,022 [    INFO] [348/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:44:07,372 [    INFO] [349/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:44:07,680 [    INFO] [350/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:44:08,517 [    INFO] [351/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:44:09,564 [    INFO] [352/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:44:09,706 [    INFO] [353/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:44:10,316 [    INFO] [354/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-26_ophys.nwb: 1 issue
+2026-12-19 12:44:10,946 [    INFO] [355/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:44:11,250 [    INFO] [356/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:44:11,503 [    INFO] [357/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:44:11,952 [    INFO] [358/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:44:12,285 [    INFO] [359/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:44:13,439 [    INFO] [360/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:44:13,882 [    INFO] [361/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-22_ophys.nwb: 1 issue
+2026-12-19 12:44:14,095 [    INFO] [362/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:44:14,891 [    INFO] [363/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-30_ophys.nwb: 1 issue
+2026-12-19 12:44:15,149 [    INFO] [364/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:44:15,290 [    INFO] [365/422] sub-FGF9-Ncre-GAD37-5-ALAR/sub-FGF9-Ncre-GAD37-5-ALAR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:44:15,969 [    INFO] [366/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:44:16,445 [    INFO] [367/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:44:17,836 [    INFO] [368/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:44:18,205 [    INFO] [369/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:44:18,214 [    INFO] [370/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:44:18,867 [    INFO] [371/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:44:19,439 [    INFO] [372/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-42_ophys.nwb: 1 issue
+2026-12-19 12:44:19,564 [    INFO] [373/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:44:20,184 [    INFO] [374/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:44:20,780 [    INFO] [375/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-17_ophys.nwb: 1 issue
+2026-12-19 12:44:22,339 [    INFO] [376/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-41_ophys.nwb: 1 issue
+2026-12-19 12:44:22,514 [    INFO] [377/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:44:22,560 [    INFO] [378/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:44:23,005 [    INFO] [379/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:44:23,459 [    INFO] [380/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:44:23,865 [    INFO] [381/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:44:24,339 [    INFO] [382/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:44:24,981 [    INFO] [383/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:44:26,849 [    INFO] [384/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:44:26,888 [    INFO] [385/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-40_ophys.nwb: 1 issue
+2026-12-19 12:44:27,176 [    INFO] [386/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-19_ophys.nwb: 1 issue
+2026-12-19 12:44:27,265 [    INFO] [387/422] sub-C57-C2-2-AL/sub-C57-C2-2-AL_ses-16_ophys.nwb: 1 issue
+2026-12-19 12:44:27,966 [    INFO] [388/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-9_ophys.nwb: 1 issue
+2026-12-19 12:44:28,140 [    INFO] [389/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-12_ophys.nwb: 1 issue
+2026-12-19 12:44:29,092 [    INFO] [390/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-8_ophys.nwb: 1 issue
+2026-12-19 12:44:29,515 [    INFO] [391/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-21_ophys.nwb: 1 issue
+2026-12-19 12:44:30,882 [    INFO] [392/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:44:31,756 [    INFO] [393/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:44:31,907 [    INFO] [394/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:44:31,945 [    INFO] [395/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-18_ophys.nwb: 1 issue
+2026-12-19 12:44:32,120 [    INFO] [396/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:44:32,442 [    INFO] [397/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-34_ophys.nwb: 1 issue
+2026-12-19 12:44:33,488 [    INFO] [398/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:44:34,150 [    INFO] [399/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-20_ophys.nwb: 1 issue
+2026-12-19 12:44:35,400 [    INFO] [400/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-33_ophys.nwb: 1 issue
+2026-12-19 12:44:35,907 [    INFO] [401/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-32_ophys.nwb: 1 issue
+2026-12-19 12:44:36,325 [    INFO] [402/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-35_ophys.nwb: 1 issue
+2026-12-19 12:44:36,522 [    INFO] [403/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:44:36,732 [    INFO] [404/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:44:37,080 [    INFO] [405/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:44:37,938 [    INFO] [406/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-13_ophys.nwb: 1 issue
+2026-12-19 12:44:38,232 [    INFO] [407/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:44:39,762 [    INFO] [408/422] sub-C57-C2-1-AR/sub-C57-C2-1-AR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:44:40,163 [    INFO] [409/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-2_ophys.nwb: 1 issue
+2026-12-19 12:44:40,469 [    INFO] [410/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-15_ophys.nwb: 1 issue
+2026-12-19 12:44:40,799 [    INFO] [411/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-5_ophys.nwb: 1 issue
+2026-12-19 12:44:40,918 [    INFO] [412/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-4_ophys.nwb: 1 issue
+2026-12-19 12:44:41,217 [    INFO] [413/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-7_ophys.nwb: 1 issue
+2026-12-19 12:44:41,839 [    INFO] [414/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-6_ophys.nwb: 1 issue
+2026-12-19 12:44:42,497 [    INFO] [415/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-28_ophys.nwb: 1 issue
+2026-12-19 12:44:43,853 [    INFO] [416/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-29_ophys.nwb: 1 issue
+2026-12-19 12:44:44,270 [    INFO] [417/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-0_ophys.nwb: 1 issue
+2026-12-19 12:44:44,749 [    INFO] [418/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-3_ophys.nwb: 1 issue
+2026-12-19 12:44:45,047 [    INFO] [419/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-1_ophys.nwb: 1 issue
+2026-12-19 12:44:45,209 [    INFO] [420/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-10_ophys.nwb: 1 issue
+2026-12-19 12:44:45,214 [    INFO] [421/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-11_ophys.nwb: 1 issue
+2026-12-19 12:44:45,877 [    INFO] [422/422] sub-C57-C2-2-AR/sub-C57-C2-2-AR_ses-14_ophys.nwb: 1 issue
+2026-12-19 12:44:47,202 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 844
+By severity:
+  WARNING: 422
+  INFO: 422
+By validator:
+  dandi: 422
+  nwbinspector: 422
+By standard:
+  DANDI-LAYOUT: 422
+  N/A: 422
+2026-12-19 12:44:47,204 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.40.49Z-3821.log
+dandi validate exited with 0
+=== Summarizing results ===
+2026-12-19 12:44:47,889 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.19-12.44.47Z-94894.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/001349/001349/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001349/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-19T12:44:52+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.18.0: dandi validate (streaming) of Dandiset 001349 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/001349 --output ./derivatives bash './code/run.sh' '.' '001349' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/001349/draft/dandiset.yaml?versionId=aFHlaKMO5VObwpab6TC7QchgYHxy8H88'
+Log files location: ./logs/duct_
+Wall Clock Time: 249.192 sec
+Memory Peak Usage (RSS): 2.2 GB
+Memory Average Usage (RSS): 2.0 GB
+Virtual Memory Peak Usage (VSZ): 3.3 TB
+Virtual Memory Average Usage (VSZ): 242.0 GB
+Memory Peak Percentage: 12.30%
+Memory Average Percentage: 11.03%
+CPU Peak Usage: 486.50%
+Average CPU Usage: 125.11%
+
